@@ -1,0 +1,129 @@
+{
+  "usuarios": [
+    {
+      "id_usuario": 1,
+      "nome": "user1",
+      "email": "admin@empresa.com",
+      "senha": "admin123",
+      "perfil": "admin",
+      "id": "3267"
+    },
+    {
+      "id_usuario": 2,
+      "nome": "joao",
+      "email": "joao@empresa.com",
+      "senha": "1234",
+      "perfil": "almoxarife",
+      "id": "0ee8"
+    }
+  ],
+  "produtos": [
+    {
+      "id_produto": 1,
+      "nome": "Martelo de Borracha",
+      "categoria": "Martelos",
+      "unidade": "un",
+      "peso": 0.9,
+      "tamanho": "20cm",
+      "material": "Borracha/Aço",
+      "estoque_atual": 3,
+      "estoque_minimo": 10,
+      "preco": 15,
+      "id": "ecf1"
+    },
+    {
+      "id_produto": 2,
+      "nome": "Chave de Fenda 3mm",
+      "categoria": "Chaves",
+      "unidade": "un",
+      "peso": 0.2,
+      "tamanho": "15cm",
+      "material": "Aço",
+      "estoque_atual": 5,
+      "estoque_minimo": 20,
+      "preco": 8,
+      "id": "ed00"
+    },
+    {
+      "id_produto": 3,
+      "nome": "Chave Inglesa 10\"",
+      "categoria": "Chaves",
+      "unidade": "un",
+      "peso": 0.5,
+      "tamanho": "25cm",
+      "material": "Aço",
+      "estoque_atual": 8,
+      "estoque_minimo": 15,
+      "preco": 25,
+      "id": "aa87"
+    },
+    {
+      "id": "9bab",
+      "nome": "aaa",
+      "categoria": "sim",
+      "unidade": "un",
+      "peso": 0,
+      "tamanho": "",
+      "material": "as",
+      "estoque_atual": null,
+      "estoque_minimo": "0ds",
+      "preco": "1"
+    },
+    {
+      "id": "5162",
+      "nome": "Sim",
+      "categoria": "aa",
+      "unidade": "un",
+      "peso": 0,
+      "tamanho": "",
+      "material": "",
+      "estoque_atual": null,
+      "estoque_minimo": "0aaa",
+      "preco": "0aa"
+    },
+    {
+      "id": "5162",
+      "nome": "Sim",
+      "categoria": "aa",
+      "unidade": "un",
+      "peso": 0,
+      "tamanho": "",
+      "material": "",
+      "estoque_atual": null,
+      "estoque_minimo": "",
+      "preco": "nnn"
+    }
+  ],
+  "movimentacoes": [
+    {
+      "id_mov": 1,
+      "id_produto": 1,
+      "id_usuario": 1,
+      "tipo": "entrada",
+      "quantidade": 20,
+      "data_hora": "2025-01-01T10:00:00Z",
+      "observacao": "Compra",
+      "id": "32d0"
+    },
+    {
+      "id_mov": 2,
+      "id_produto": 1,
+      "id_usuario": 2,
+      "tipo": "saida",
+      "quantidade": 17,
+      "data_hora": "2025-01-02T11:00:00Z",
+      "observacao": "Uso",
+      "id": "803e"
+    },
+    {
+      "id_mov": 3,
+      "id_produto": 3,
+      "id_usuario": 2,
+      "tipo": "entrada",
+      "quantidade": 30,
+      "data_hora": "2025-01-03T09:30:00Z",
+      "observacao": "Reabastecimento",
+      "id": "1def"
+    }
+  ]
+}
